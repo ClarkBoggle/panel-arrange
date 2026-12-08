@@ -118,8 +118,8 @@ until panel-arrange is updated for that version.
 
 ## Files
 
-`package/` is a copy of `containments/panel` of plasma-desktop 6.8.2 (tag
-`v6.8.2`), laid out as a package: the `.qml` and `.js` files in
+`package/` is a copy of `containments/panel` of plasma-desktop 6.8.3 (tag
+`v6.8.3`), laid out as a package: the `.qml` and `.js` files in
 `contents/ui/`, `main.xml` in `contents/config/`. Compared to it:
 
 **Added**
