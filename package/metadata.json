@@ -1,6 +1,6 @@
 {
     "KPackageStructure": "Plasma/Applet",
-    "X-Plasma-RootPath": "pannel-arrange",
+    "X-Plasma-RootPath": "panel-arrange",
     "KPlugin": {
         "Authors": [
             {

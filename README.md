@@ -1,4 +1,4 @@
-# pannel-arrange
+# panel-arrange
 
 *Made for myself with AI, offered to anyone who finds it useful.*
 
@@ -36,24 +36,24 @@ The panel configuration open, the popup of a CPU monitor widget opened over it:
 16 × 9 cells, moved to 38 cells from the start of the panel. The desktop shows
 the grid of plasma-arrange.
 
-[![Panel configuration open, the popup of a CPU monitor widget with its handles](https://github.com/ClarkBoggle/pannel-arrange/blob/assets/desktop-popup.jpg?raw=true)](https://github.com/ClarkBoggle/pannel-arrange/blob/assets/desktop-popup.jpg?raw=true)
+[![Panel configuration open, the popup of a CPU monitor widget with its handles](https://github.com/ClarkBoggle/panel-arrange/blob/assets/desktop-popup.jpg?raw=true)](https://github.com/ClarkBoggle/panel-arrange/blob/assets/desktop-popup.jpg?raw=true)
 
 The popup in edit mode: its frame, the resize handles on its free edges and
 corners (not on the edge against the panel), its size and position in the
 middle.
 
-![The popup in edit mode, with its handles, its size and its position](https://github.com/ClarkBoggle/pannel-arrange/blob/assets/popup.png?raw=true)
+![The popup in edit mode, with its handles, its size and its position](https://github.com/ClarkBoggle/panel-arrange/blob/assets/popup.png?raw=true)
 
 ## Your system is not modified
 
-- Plasma's panel is built into a plugin (`org.kde.panel.so`): pannel-arrange is a
+- Plasma's panel is built into a plugin (`org.kde.panel.so`): panel-arrange is a
   **copy of its source** (`containments/panel` of plasma-desktop, at the tag of
   the installed Plasma version), with the popup resizing added to it.
 - **Everything is installed in your home folder**:
   - the panel, in `~/.local/share/plasma/plasmoids/org.kde.panel`. Plasma uses
     it instead of the one of its plugin, for your user only;
   - a copy of Plasma's panel translations, in
-    `~/.local/share/locale/<language>/LC_MESSAGES/plasma_applet_pannel-arrange.mo`
+    `~/.local/share/locale/<language>/LC_MESSAGES/plasma_applet_panel-arrange.mo`
     (the copy of the panel looks for them under this name).
 - **Nothing is changed in the system**: no file outside your home folder is
   written, the plugin stays untouched, no root rights are needed (never run the
@@ -73,8 +73,8 @@ middle.
 ## Installation
 
 ```sh
-git clone https://github.com/ClarkBoggle/pannel-arrange.git
-cd pannel-arrange
+git clone https://github.com/ClarkBoggle/panel-arrange.git
+cd panel-arrange
 ./install.sh
 ```
 
@@ -114,7 +114,7 @@ Seeing a new Plasma version, it runs `./update-plasma.sh` first (which can also
 be run directly): it fetches the panel source of the new version, applies the
 popup resizing to it again and reinstalls. If the changes conflict with the new
 version, it removes the installed copy and stops: Plasma uses its own panel
-until pannel-arrange is updated for that version.
+until panel-arrange is updated for that version.
 
 ## Files
 
@@ -242,7 +242,7 @@ panel, so that existing panels use it.
 ```diff
  {
 +    "KPackageStructure": "Plasma/Applet",
-+    "X-Plasma-RootPath": "pannel-arrange",
++    "X-Plasma-RootPath": "panel-arrange",
      "KPlugin": {
 ```
 
@@ -253,7 +253,7 @@ panel, so that existing panels use it.
 ```
 
 Plasma then looks for the panel translations under the name
-`plasma_applet_pannel-arrange`: `install.sh` copies Plasma's under that name.
+`plasma_applet_panel-arrange`: `install.sh` copies Plasma's under that name.
 
 ## Credits
 

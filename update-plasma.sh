@@ -40,7 +40,7 @@ fi
 # No git identity configured: the commits of the update are made under a
 # neutral name (git would refuse them otherwise)
 if ! git var GIT_AUTHOR_IDENT > /dev/null 2>&1; then
-    export GIT_AUTHOR_NAME="pannel-arrange update" GIT_AUTHOR_EMAIL="pannel-arrange@localhost"
+    export GIT_AUTHOR_NAME="panel-arrange update" GIT_AUTHOR_EMAIL="panel-arrange@localhost"
     export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
     commit="git -c user.name='$GIT_AUTHOR_NAME' -c user.email=$GIT_AUTHOR_EMAIL commit"
 else
