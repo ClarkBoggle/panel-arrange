@@ -75,17 +75,16 @@ cp "$panel/metadata.json" "$worktree/package/"
 git -C "$worktree" add --all package
 
 if git -C "$worktree" diff --cached --quiet; then
-    echo "The panel has not changed since the last update: nothing to merge."
-    # (a new Plasma version with the same panel is tagged too)
-    git tag --force "plasma-$version" upstream > /dev/null
-    ./install.sh
-    push_reminder
-    exit 0
+    # (a new Plasma version with the same panel is tagged too; the merge below
+    # still runs: an earlier version may not have been merged yet)
+    echo "The panel has not changed since the last update."
+else
+    git -C "$worktree" commit --quiet -m "org.kde.panel containment of Plasma $version (plasma-desktop v$version, unmodified, laid out as a package)"
 fi
-git -C "$worktree" commit --quiet -m "org.kde.panel containment of Plasma $version (plasma-desktop v$version, unmodified, laid out as a package)"
 git tag --force "plasma-$version" upstream > /dev/null
 
-# 3. Our changes applied again on the new version
+# 3. Our changes applied again on the new version (nothing to do if upstream is
+#    already merged)
 if ! git merge --no-edit -m "Update to the panel of Plasma $version" upstream; then
     # The installed copy is made for the previous Plasma version: removed, so
     # that Plasma uses its own, up to date, panel until the conflicts are resolved
