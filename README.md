@@ -63,7 +63,7 @@ middle.
 
 ## Requirements
 
-- KDE Plasma 6.8 (made and tested with 6.8.2, on Wayland)
+- KDE Plasma 6.8 (made and tested with 6.8.2 to 6.8.4, on Wayland)
 - `git` and a network connection after a Plasma update (to fetch the panel
   source of the new version)
 - Plasma started by systemd (`plasma-plasmashell` user service, the default)
@@ -119,8 +119,9 @@ until panel-arrange is updated for that version.
 ## Files
 
 `package/` is a copy of `containments/panel` of plasma-desktop 6.8.3 (tag
-`v6.8.3`), laid out as a package: the `.qml` and `.js` files in
-`contents/ui/`, `main.xml` in `contents/config/`. Compared to it:
+`v6.8.3`; the panel is unchanged in 6.8.4), laid out as a package: the `.qml`
+and `.js` files in `contents/ui/`, `main.xml` in `contents/config/`. Compared
+to it:
 
 **Added**
 
